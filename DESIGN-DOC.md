@@ -1,7 +1,7 @@
 # [Project_Name] Design Document
-
-## Description
 ---
+## Description
+
 * *Description of the product*
 
 * *What is the goal of the product?*
@@ -9,7 +9,7 @@
 
 
 ## Constraints and Assumptions 
----
+
 *Any constraint that you need to keep in mind for your design*
 
 *Any assumptions that you have made while coming up with the design*
@@ -21,7 +21,7 @@
 | [ 2 weeks ]              | in [ 4 weeks ] | [MVP] [1.0.0] |
 
 ## Potential solutions
----
+
 *Section should include alternative implementations/solutions*
 
 **Document all the Spikes done to evaluate potential solutions.* *
@@ -39,7 +39,6 @@
 link to document pros/cons
 
 ## Functional Requirements (Features/epics/user stories)
----
 
 <table>
     <thead>
@@ -69,9 +68,9 @@ link to document pros/cons
 </table>
 
 ## System Design and Architecture
----
+
 >  [Draw.io](https://app.diagrams.net/).  
-### *Tech stack*
+### Tech stack
 The list of technologies we will use to build the application are as follows ( Backend/Frontend/APIs/libraries/...) :
 
 | Technology          | Purpose                | Version  |
@@ -81,28 +80,28 @@ The list of technologies we will use to build the application are as follows ( B
 | [Backend Framework] | [Spring Boot]          | [2.4.1]  |
 | [Frontend]          | [React]                | [17.0.1] |
 
-### *Software Design*
+### Software Design
 *Architecture* :
 
     We plan to build the application using [Architecture] style. 
 *System Design*
 
     * insert system design diagram *
-### *Use case Diagram*
+### Use case Diagram
 
     * insert Use case diagram *
-### *Activity Diagram*
+### Activity Diagram
 
     * insert Activity diagram *
-### *Data Model*
+### Data Model
 
     * insert Data Model diagram *
-### *Algorithms and logic*
+### Algorithms and logic
 
     * link to wiki *
-### *User Interface Design*
+### User Interface Design
 
-    * insert FrontEnd Design *
+    * insert User Interface Design *
 
 
 
